@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "id": "arcaneawakening",
+  "version": "1.0.0",
+  "name": "Arcane Awakening",
+  "description": "Discover Fire Fragments and awaken supernatural fire powers.",
+  "authors": ["Arcane Awakening"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.arcaneawakening.ArcaneAwakening"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
